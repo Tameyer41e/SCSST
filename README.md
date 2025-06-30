@@ -1,7 +1,7 @@
 For English ReadMe, please view [README_EN.md](./README_EN.md)
 
 <a id="anchor1"></a>
-# OBS時計の概要  
+# LockScreenOverlay
 こちらはOBSを用いた配信などで配信画面に現在の時刻を表示するための時計となっています  
 
 ※表示サンプル  
@@ -39,7 +39,7 @@ For English ReadMe, please view [README_EN.md](./README_EN.md)
 インストールされているフォントによっては見栄えがサンプルと違う風に表示される可能性もありますが、そちらは後述の[フォントの設定について](#anchor6)をご確認お願いいたします。  
   
 ### 本プロジェクトのダウンロード、及びOBSへの取り込む手順
-1. [プロジェクトページ](https://github.com/RoyKitagawa/OBS-DateTimeClock)からZipファイルをダウンロードし、任意の場所に解凍する
+1. [プロジェクトページ](https://github.com/RoyKitagawa/LockScreenOverlay)からZipファイルをダウンロードし、任意の場所に解凍する
 ![image](https://user-images.githubusercontent.com/78025620/149198154-ad08545f-f9af-44ca-9786-64862252949e.png)  
 2. OBS上で「ブラウザ」のソースを追加  
 ![OBS-1](https://user-images.githubusercontent.com/78025620/149194173-b8f09038-f792-4be9-ad82-53452c1fa352.png) ![OBS-2](https://user-images.githubusercontent.com/78025620/149194272-326b6820-42d5-42da-b103-b049bc077f21.png)
